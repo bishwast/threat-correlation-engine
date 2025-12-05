@@ -1,0 +1,34 @@
+[
+  {
+    "id": 101,
+    "timestamp": "2025-12-05T08:00:01Z",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "10.0.0.5",
+    "alert": "Suspicious Login Attempt",
+    "severity": 4
+  },
+  {
+    "id": 102,
+    "timestamp": "2025-12-05T08:01:15Z",
+    "src_ip": "192.168.1.15",
+    "dst_ip": "10.0.0.5",
+    "alert": "Malware Detected",
+    "severity": 7
+  },
+  {
+    "id": 103,
+    "timestamp": "2025-12-05T08:02:30Z",
+    "src_ip": "192.168.1.10",
+    "dst_ip": "10.0.0.5",
+    "alert": "Repeated Login Failure",
+    "severity": 5
+  },
+  {
+    "id": 104,
+    "timestamp": "2025-12-05T08:03:45Z",
+    "src_ip": "10.10.10.20",
+    "dst_ip": "10.0.0.8",
+    "alert": "Data Exfiltration Attempt",
+    "severity": 9
+  }
+]
